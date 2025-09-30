@@ -1,0 +1,119 @@
+body {
+    background-image: url(./img/cake-photo\ 1.jpg);
+    margin: 0;
+    padding: 0;
+    font-family: 'Playfair Display', serif;
+}
+
+.header__nav>a {
+    font-size: 13px;
+}
+
+.header__contact {
+    font-size: 13px;
+}
+
+.about-cakes__cake {
+    font-size: 78px;
+}
+
+.about-cakes__hand-work {
+    font-style: italic;
+}
+
+.about-cakes__choose-cake {
+    font-size: 13px;
+}
+
+.ul__give>p {
+    font-size: 14px;
+}
+
+.our-cakes__our-cakes {
+    font-size: 40px;
+}
+
+.li__name {
+    font-size: 24px;
+}
+
+.li__kinds {
+    font-size: 24px;
+}
+
+.li__look {
+    font-size: 18px;
+}
+
+.inform__name {
+    font-size: 27px;
+}
+
+.inform__year {
+    font-size: 25px;
+}
+
+.inform__text {
+    font-size: 20px;
+}
+
+.our-pluse {
+    background-image: url(./img/berries.jpg);
+}
+
+.our-pluse__our-pluse {
+    font-size: 40px;
+}
+
+.our-pluse__question {
+    font-size: 30px;
+    font-style: italic;
+}
+
+.text__top {
+    font-size: 20px;
+}
+
+.text__bottom {
+    font-size: 20px;
+}
+
+.contact__heading {
+    font-size: 40px;
+}
+
+.tel__number {
+    font-size: 20px;
+}
+
+.tel__text {
+    font-size: 20px;
+}
+
+.mail__number {
+    font-size: 20px;
+}
+
+.mail__text {
+    font-size: 20px;
+}
+
+.adress__number {
+    font-size: 20px;
+}
+
+.adress__text {
+    font-size: 20px;
+}
+
+.social__number {
+    font-size: 20px;
+}
+
+.social__numb {
+    font-size: 20px;
+}
+
+.sgq {
+    background-color: aqua;
+}
