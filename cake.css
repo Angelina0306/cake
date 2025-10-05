@@ -1,0 +1,359 @@
+body {
+    max-width: 1218px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #FBEBEA;
+    font-family: 'Playfair Display', serif;
+    margin: 0 auto;
+}
+
+.header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+}
+
+.nav__items {
+    margin-left: 45px;
+    margin-right: 285px;
+    display: flex;
+    gap: 40px;
+}
+
+.order {
+    min-width: 171px;
+}
+
+.our-cakes {
+    min-width: 90px;
+}
+
+.about-us {
+    min-width: 40px;
+}
+
+.how-order {
+    min-width: 94px;
+}
+
+.header__contact {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    min-width: 99px;
+}
+
+.nav__items {
+    list-style-type: none;
+}
+
+.reviwce {
+    min-width: 18px;
+}
+
+.nav__item>a {
+    font-size: 13px;
+    color: black;
+    text-decoration: none;
+}
+
+.nav__item>a:hover {
+    color: red;
+}
+
+.header__contact {
+    font-size: 13px;
+}
+
+.about-cakes {
+    margin-right:-15px ;
+    width: 100%;
+    height: 918px;
+    background-image: url(./img/pink-cake-with-berries.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right;
+
+}
+
+.about-cakes__cake {
+    max-width: 314px;
+    font-size: 78px;
+    margin-top: 130px;
+}
+
+.about-cakes__hand-work {
+    font-style: italic;
+    font-size: 40px;
+    margin-bottom: 75px;
+}
+
+.about-cakes__choose-cake {
+    border-radius: 25px;
+    border: 2px solid #F50049;
+    padding: 12px 62px;
+    background-color: #F50049;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.cakes__ul {
+    padding-left: 0 ;
+    margin-top: 100px;
+    display: flex;
+    gap: 40px;
+    list-style-type: none ;
+}
+
+.ul__give {
+    display: flex;
+    gap: 5px;
+}
+
+.structure {
+    width: 55px;
+    height: 55px;
+}
+
+.gives {
+    width: 55px;
+    height: 55px;
+}
+
+.ul__structurs {
+    display: flex;
+    gap: 5px;
+}
+
+.ul__give>p {
+    font-size: 14px;
+}
+
+.our-cakes__our-cakes {
+    font-size: 40px;
+}
+
+.our-cakes {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.our-cakes__list {
+    display: grid;
+    width: 100%;
+    gap: 38px;
+    height: 655px;
+    grid-template: "A B"
+                    "A C";
+}
+
+.one {grid-area: A;}
+.two {grid-area: B;}
+.three{grid-area: C;}
+
+.list__li {
+    position: relative;
+    overflow: hidden;
+}
+
+.li__name,
+.li__kinds,
+.li__look,
+.li__vector {
+    position: absolute;
+    color: black
+}
+
+.li__name {
+    top: 10px;
+    left: 35px;
+    font-size: 24px;
+}
+
+.li__kinds {
+    top: 40px;
+    left: 35px;
+    font-size: 20px;
+}
+
+.li__look {
+    bottom: 35px;
+    right: 65px;
+    font-size: 18px;
+    text-decoration: none;
+    
+}
+
+.li__vector {
+    bottom: 35px;
+    right: 35px;
+}
+
+
+.rewivce {
+    width: 100%;
+    margin-top: 100px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 115px;
+}
+
+.rewivce__main {
+    font-size: 40px;
+    margin-bottom: 58px;
+}
+
+.rewivce__people {
+    width: 100%;
+    display: flex;
+    gap: 68px;
+    align-items: center;
+    justify-content: center;
+}
+
+.people__foto {
+    width: 210px;
+    height: 210px;
+}
+
+.inform {
+    /* display: flex;
+    gap: 19px;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start; */
+}
+
+.inform__name {
+    font-size: 27px;
+}
+
+.inform__year {
+    font-size: 25px;
+}
+
+.inform__text {
+    font-size: 20px;
+    max-width: 403px;
+}
+
+.our-pluse {
+    background-image: url(./img/white-cake-with-berries.png);
+    background-repeat: no-repeat;
+   background-size: contain;
+   width: 100%;
+   height: 622px;
+}
+
+.our-pluse__list {
+    width: 100%;
+    list-style: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+    text-align: right;
+}
+
+.our-pluse__add {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+.our-pluse__our-pluse {
+    text-align: center;
+    font-size: 40px;
+}
+
+.our-pluse__question {
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.add__text {
+    text-align: left;
+}
+
+.text__top {
+    font-size: 20px;
+    max-width: 423px;
+}
+
+.text__bottom {
+    font-size: 20px;
+}
+
+.local {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact__heading {
+    font-size: 40px;
+}
+
+.tel__number {
+    font-size: 20px;
+}
+
+.tel__text {
+    font-size: 20px;
+}
+
+.mail__number {
+    font-size: 20px;
+}
+
+.mail__text {
+    font-size: 20px;
+}
+
+.adress__number {
+    font-size: 20px;
+}
+
+.adress__text {
+    font-size: 20px;
+}
+
+.social__number {
+    font-size: 20px;
+}
+
+.social__numb {
+    font-size: 20px;
+}
+
+.instargam {
+    border-radius: 2px solid #fff;
+    color: #fff;
+}
+
+
+.footer {
+    margin-top: 119px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #D0D0D0;
+}
+
+.footer__nav__items {
+    display: flex;
+    gap: 55px;
+    list-style-type: none;
+}
+
+.footer__nav__item>a {
+    font-size: 13px;
+    color: grey;
+    text-decoration: none;
+}
