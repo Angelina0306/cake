@@ -1,15 +1,12 @@
 body {
-    max-width: 1218px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+ 
     background-color: #FBEBEA;
     font-family: 'Playfair Display', serif;
-    margin: 0 auto;
+    margin-top: 60px;
 }
 
 .header {
+    max-width: 1218px;
     width: 100%;
     display: flex;
     align-items: center;
@@ -17,26 +14,27 @@ body {
 }
 
 .nav__items {
-    margin-left: 45px;
-    margin-right: 285px;
+    
     display: flex;
+    align-items: center;
+    margin: 0 15px;
     gap: 40px;
 }
 
 .order {
-    min-width: 171px;
+    margin-left: auto;
 }
 
 .our-cakes {
-    min-width: 90px;
+    margin-left: auto;
 }
 
 .about-us {
-    min-width: 40px;
+    margin-left: auto;
 }
 
 .how-order {
-    min-width: 94px;
+    margin-left: auto;
 }
 
 .header__contact {
@@ -77,6 +75,11 @@ body {
     background-size: contain;
     background-position: right;
 
+}
+
+.about-cakes__div {
+    max-width: 1218px;
+    margin-top: 155px;
 }
 
 .about-cakes__cake {
